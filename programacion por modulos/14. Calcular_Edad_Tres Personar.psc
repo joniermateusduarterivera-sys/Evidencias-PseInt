@@ -4,6 +4,7 @@ funcion dia_actual <- tomar_dia_actual
 	escribir "ingrese dia actual: "
 	leer dia_actual
 FinFuncion
+
 funcion mes_actual <- tomar_mes_actual
 	definir mes_actual Como Entero
 	escribir "ingrese mes actual: "
